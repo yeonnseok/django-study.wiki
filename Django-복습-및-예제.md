@@ -28,10 +28,20 @@ RESTFul API는 크게 세가지 부분으로 이루어져있는데요,
 우리가 urls.py에 매핑하는 url들은 리소스와 식별자만으로 표현해야 합니다.
 
 ``` python
-# 특정 feed를 불러오는 행위
-'/feeds/<int:pk>/show'   # show라는 동사가 들어있으므로 잘못된 설계
+urlpatterns = [
+    path('', views.index, name='index'),
+    path('new/',views.new,name='new'),
+    path('<int:id>', views.show, name='show'),
+    path('<int:id>/edit',views.edit, name='edit'),
+    path('<int:id>/delete',views.delete,name='delete'),
+]
+```
 
-GET '/feeds/<int:id>'    # HTTP 메서드(행위)와 함께 자원과 식별자로만 URL을 설계, rest api
+``` python
+# 특정 feed를 수정하는 행위
+'/feeds/<int:pk>/edit'   # edit라는 동사가 들어있으므로 잘못된 설계
+
+PUT '/feeds/<int:id>'    # HTTP 메서드(행위)와 함께 자원과 식별자로만 URL을 설계, rest api
 
 ```
 
