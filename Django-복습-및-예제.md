@@ -368,4 +368,4 @@ def list_order(request):
 
 - [선택과제] 오늘 BookStore 실습을 해보고 싶은 분들은 [여기서](https://github.com/yeonnseok/django-study/tree/bookstore-sample) 해당 저장소를 클론받은 후에 진행해주세요. 실습은 자유입니다. 
 - [선택과제] 오늘 배운 모델 설계 방식으로 본인의 아이디어 기획에 해당하는 모델들을 설계하고 관계 그래프를 그려보세요. 테이블까지 해보면 더 좋구요!
-    - UML이나 ERD 다이어그램을 그리는 여러 사이트가 있지만 무료이고 사용법이 간단한 [draw.io](draw.io)를 추천드립니다. 
+    - UML이나 ERD 다이어그램을 그리는 여러 사이트가 있지만 무료이고 사용법이 간단한 [draw.io](https://app.diagrams.net/)를 추천드립니다. 
