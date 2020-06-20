@@ -352,7 +352,10 @@ def list_order(request):
 
 ---
 ## 과제 공지
-- 실습을 해보고 싶은 분들은 [여기서](https://github.com/yeonnseok/django-study/tree/bookstore-sample) "bookstore-sample" 브랜치를 클론받은 후에 진행해주세요. 실습은 자유입니다. 실습을 진행하신 분에 한해서 코드리뷰해드릴게요!
+- 다음 부터 자바스크립트 강의가 시작됩니다. 그 전에 [코드카데미 자바스크립트 기초 과제](https://www.codecademy.com/learn/introduction-to-javascript)를 최소 ch9까지 필수로 완료해주세요.
+- 오늘 발표한 본인 아이디어를 기반으로 기획서 markdown으로 작성해서 깃헙에 업로드 해주세요. 매주 기획서 관련 과제가 나갈 예정이고, 이를 기반으로 최종 팀빌딩 전까지 기획서를 업데이트해주시면 됩니다. (이번 주 기획서에 반드시 들어가야할 내용 : 서비스 개요, 핵심 기능, 간단한 시장 조사(비슷한 서비스 있는지, 차별점 등))
+<img src="https://user-images.githubusercontent.com/42382027/85191905-8ec48280-b2fb-11ea-9f43-95afda8f4549.png" width="500"/>
 
-- 오늘 배운 모델 설계 방식으로 본인의 아이디어 기획에 해당하는 모델들을 설계하고 관계 그래프를 그려보세요. 테이블까지 해보면 더 좋구요!
-    - UML이나 ERD 다이어그램을 그리는 여러 사이트가 있지만 무료이고 사용법이 간단한 [draw.io](draw.io)를 추천드립니다.
+- [선택과제] 오늘 BookStore 실습을 해보고 싶은 분들은 [여기서](https://github.com/yeonnseok/django-study/tree/bookstore-sample) 해당 저장소를 포크(fork)하시고  클론받은 후에 진행해주세요. 실습은 자유입니다. 실습을 진행하신 분에 한해서 코드리뷰 해드릴게요!
+- [선택과제] 오늘 배운 모델 설계 방식으로 본인의 아이디어 기획에 해당하는 모델들을 설계하고 관계 그래프를 그려보세요. 테이블까지 해보면 더 좋구요!
+    - UML이나 ERD 다이어그램을 그리는 여러 사이트가 있지만 무료이고 사용법이 간단한 [draw.io](draw.io)를 추천드립니다. 
