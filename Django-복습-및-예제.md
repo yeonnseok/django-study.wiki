@@ -235,8 +235,8 @@ class Member(admin.ModelAdmin):
 
 ``` python
 urlpatterns = [
-    path('signup/', signup, name="signup"),
-    path('members/list/', list_member, name="list_member"),
+    path('signup/', signup, name="signup"),  # 회원가입
+    path('members/list/', list_member, name="list_member"),   # 회원 목록
 ]
 ```
 
